@@ -1,0 +1,96 @@
+{% load static %} {% include 'nav.html' %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+
+ 
+    <div class="team">
+        <h2>Our Team</h2>
+        {% for member in team_members %}
+            <div class="member">{{ member }}</div>
+        {% empty %}
+            <p>No team members listed.</p>
+        {% endfor %}
+    </div>
+  
+  <div class="bg-about">
+    <h1>About Our Company</h1>
+    <p>Driven by innovation. Guided by values.</p>
+  </div>
+
+  <div class="container">
+    <section class="section">
+      <h2>Who We Are</h2>
+      <p>
+        We are a passionate team of designers, developers, and strategists committed to crafting digital experiences that drive success. Since our founding in 2015, we've helped businesses grow through tailored digital solutions.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to empower businesses with intuitive, impactful, and scalable digital solutions. We believe in building relationships, not just products.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Meet the Team</h2>
+      <div class="team">
+        <div class="member">
+          <img src="/static/images/dev3.jpg" alt="Team Member">
+          <h3>Max Doe</h3>
+          <p>CEO & Founder</p>
+        </div>
+        <div class="member">
+          <img src="/static/images/dev1.jpg" alt="Team Member">
+          <h3>John Smith</h3>
+          <p>Lead Developer</p>
+        </div>
+        <div class="member">
+          <img src="/static/images/dev2.jpg" alt="Team Member">
+          <h3>Emily Johnson</h3>
+          <p>Project Manager</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="section contact">
+      <h2>Contact Us</h2>
+      <p>Email: info@yourcompany.com</p>
+      <p>Phone: +1 (123) 456-7890</p>
+      <p>Location: 123 Digital Way, Tech City, TX 75000</p>
+    </section> -->
+  </div>
+{% include "footer.html" %} 
+    
+    {% comment %} <h1>this is about page</h1>
+    {% for a in num1 %} 
+    {{a}} 
+    {% endfor %} 
+
+    {% if ans == 1 %}
+    <h1>welcome</h1>
+    {% endif %} 
+    
+    {% if name == "tom" %}
+    <p>how is the weather outside</p>
+    {% endif %} 
+    
+    {% if num2 < 15 %}
+    <h1>good morning</h1>
+    {% elif num2 == 5 or num2 == 1 %} 
+    <h1>good afternoon</h1>
+    {% else %}
+    <h1>Good night</h1>
+    {% endif %}
+
+{% if "luke" in name2 %}
+<h1>the name luke is present</h1>
+
+{% endif %} {% endcomment %}
+
+  </body>
+</html>

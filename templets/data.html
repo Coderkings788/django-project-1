@@ -1,0 +1,31 @@
+{% include 'nav.html' %}
+<div class="view">
+    <p>Our company is a leading distributer and seller of high-quality & eco-friendly products</p>
+    <table class='table'>
+      <tr>
+        <th>Company Name</th>
+        <th>Product Name</th>
+        <th>Seller Name</th>
+        <th>Edit</th>
+        <th>Delete</th>
+      </tr>
+      {% for a in fdata %}
+      <tr>
+        <td> {{a.cname}} </td>
+        <td> {{a.pname}} </td>
+        <td> {{a.sname}} </td>
+        <td> <button class="views-btn"  ><a href="edit/{{a.id}}">Edit</a></button> </td>
+        <td> <button class="views-btn"  ><a href="delete/{{a.id}}">Delete</a></button> </td>
+      </tr>
+      {% endfor %}
+    </table>
+</div>
+<div class="carousel2">
+  <div class="carousel2-track">
+    <img src="/static/images/dev1.jpg" alt="Image 1" class="carousel2-slide">
+    <img src="/static/images/dev2.jpg" alt="Image 2" class="carousel2-slide">
+    <img src="/static/images/dev3.jpg" alt="Image 3" class="carousel2-slide">
+  </div>
+</div>
+
+{% include "footer.html" %} 

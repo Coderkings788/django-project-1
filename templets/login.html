@@ -1,0 +1,29 @@
+{% include 'nav.html' %}
+<div class="para">
+    <h1>Welcome</h1>
+    <form action="">
+        <div class="form-group">
+      <label for="firstName">FirstName:-</label>
+      <input type="text" id="firstName" name="firstName" value="{{firstname}}" required>
+    </div>
+
+    <div class="form-group">
+      <label for="lastName">LastName:-</label>
+      <input type="text" id="lastName" name="lastName" value="{{lastname}}" required>
+    </div>
+
+    <div class="form-group">
+      Gender:
+        <label for="Male">Male</label>
+        <input  id="Male" type="radio" name="gender" value="Male" required>
+        <label for="Female">Female</label>
+        <input id="Female" type="radio" name="gender" value="Female"> 
+    </div>
+    <button type="submit" class="submit-button"><a>Submit/Login</a></button>
+    </form>
+    {% if fullname %}
+    <p>Welcome: <strong>{{ fullname }}</strong><br>
+    gender:{{gender}}</p>
+    {% endif %}
+</div>
+{% include "footer.html" %} 
